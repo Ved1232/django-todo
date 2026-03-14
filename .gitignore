@@ -1,22 +1,43 @@
 # Python
-__pycache__/
-*.py[cod]
-*.pyo
+__pycache__/ *.py[cod] *.pyo
 
 # Virtual environment
 venv/
 
 # Django stuff
-*.log
+*.log db.sqlite3 staticfiles/
+
+# IDEs
+.vscode/ .idea/ *.sublime-project *.sublime-workspace
+
+# OS
+.DS_Store Thumbs.db
+
+# Terraform
+.terraform/ *.tfstate *.tfstate.* .terraform.lock.hcl
+
+# Python
+venv/ __pycache__/ *.pyc
+
+# Secrets
+.env
+
+# Terraform
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Django
 db.sqlite3
 staticfiles/
 
-# IDEs
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
+# Secrets
+.env
 
-# OS
-.DS_Store
-Thumbs.db
